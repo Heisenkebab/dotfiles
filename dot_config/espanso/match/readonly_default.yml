@@ -1,0 +1,11 @@
+%YAML 1.1
+---
+matches:
+- replace: ä
+  trigger: ;ae
+- replace: ö
+  trigger: ;oe
+- replace: ü
+  trigger: ;ue
+- replace: ß
+  trigger: ;ss

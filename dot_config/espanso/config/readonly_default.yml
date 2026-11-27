@@ -1,0 +1,7 @@
+%YAML 1.1
+---
+backend: Inject
+keyboard_layout:
+  layout: us
+  variant: altgr-intl
+show_notifications: false

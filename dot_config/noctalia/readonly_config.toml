@@ -1,0 +1,225 @@
+[bar]
+order = ["main"]
+
+[bar.default]
+auto_hide = false
+background_opacity = 1.0
+border = "outline"
+border_width = 0.0
+capsule = false
+capsule_fill = "surface_variant"
+capsule_opacity = 1.0
+capsule_radius = 8.0
+capsule_thickness = 0.76
+center = ["clock"]
+concave_edge_corners = true
+contact_shadow = false
+enabled = false
+end = ["tray", "notifications", "network", "bluetooth", "volume", "brightness", "battery", "session"]
+font_family = ""
+font_scale = 1.0
+font_weight = 500
+hover_highlight = true
+layer = "top"
+margin_edge = 0
+margin_ends = 100
+margin_opposite_edge = 0
+padding = 14
+panel_overlap = 1
+position = "top"
+radius = 12
+radius_bottom_left = 12
+radius_bottom_right = 12
+radius_top_left = 12
+radius_top_right = 12
+reserve_space = true
+scale = 1.0
+shadow = true
+show_on_workspace_switch = true
+smart_auto_hide = false
+start = ["wallpaper", "workspaces"]
+thickness = 34
+widget_spacing = 6
+
+[bar.default.monitor.primary]
+enabled = true
+match = "DP-2"
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 60
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 120
+
+[idle.behavior.suspend]
+action = "suspend"
+enabled = true
+timeout = 300
+
+[location]
+address = "Vienna, Austria"
+auto_locate = false
+
+[lockscreen]
+lock_before_suspend = true
+
+[lockscreen_widgets]
+enabled = true
+widget_order = ["main-panel", "sticker-main", "user-greeting", "date-main", "clock-main", "login-box"]
+
+[lockscreen_widgets.widget.clock-main]
+box_height = 80.0
+box_width = 200.0
+cx = 1540.0
+cy = 403.2000000000001
+output = "DP-2"
+type = "clock"
+
+[lockscreen_widgets.widget.clock-main.settings]
+background = false
+center_text = true
+clock_style = "digital"
+color = "on_surface"
+format = "{:%H:%M}"
+shadow = false
+
+[lockscreen_widgets.widget.date-main]
+box_height = 40.0
+box_width = 300.0
+cx = 1200.0
+cy = 425.2000000000001
+output = "DP-2"
+type = "clock"
+
+[lockscreen_widgets.widget.date-main.settings]
+background = false
+center_text = true
+clock_style = "digital"
+color = "on_surface_variant"
+format = "{:%A, %d. %B}"
+shadow = false
+
+[lockscreen_widgets.widget.login-box]
+box_height = 140.0
+box_width = 750.0
+cx = 1280.0
+cy = 1270.0
+output = "DP-2"
+type = "login_box"
+
+[lockscreen_widgets.widget.login-box.settings]
+background_color = "surface"
+background_opacity = 0.95
+background_radius = 20.0
+center_password_text = false
+input_opacity = 1.0
+input_radius = 12.0
+layout = "regular"
+show_caps_lock = false
+show_keyboard_layout = false
+show_login_button = true
+show_media = false
+show_session_buttons = true
+show_unlock_hint = false
+show_weather = false
+
+[lockscreen_widgets.widget.main-panel]
+box_height = 140.0
+box_width = 850.0
+cx = 1280.0
+cy = 403.2000000000001
+output = "DP-2"
+type = "label"
+
+[lockscreen_widgets.widget.main-panel.settings]
+background = true
+background_color = "surface"
+background_opacity = 0.95
+background_radius = 24.0
+color = "surface"
+description = ""
+shadow = true
+title = ""
+
+[lockscreen_widgets.widget.sticker-main]
+box_height = 80.0
+box_width = 80.0
+cx = 940.0
+cy = 403.2000000000001
+output = "DP-2"
+type = "sticker"
+
+[lockscreen_widgets.widget.sticker-main.settings]
+background = false
+image_path = "/nix/store/0cfhbskwd93lrf7aaflhkck7jl6dbhfa-noctalia-logo.svg"
+opacity = 1.0
+
+[lockscreen_widgets.widget.user-greeting]
+box_height = 40.0
+box_width = 300.0
+cx = 1200.0
+cy = 381.2000000000001
+output = "DP-2"
+type = "label"
+
+[lockscreen_widgets.widget.user-greeting.settings]
+background = false
+color = "on_surface"
+description = ""
+opacity = 1.0
+shadow = false
+title = "Welcome heisenkebab"
+
+[shell.launcher]
+app_grid = false
+auto_paste = "auto"
+categories = true
+compact = false
+fetch_exchange_rates = true
+pinned = []
+provider_prefix = "/"
+show_app_origin_indicator = true
+show_icons = true
+sort_by_usage = true
+
+[shell.launcher.providers.calculator]
+global = true
+prefix = "calc"
+
+[shell.launcher.providers.emoji]
+prefix = "emo"
+
+[shell.launcher.providers.session]
+global = false
+prefix = "session"
+
+[shell.launcher.providers.wallpaper]
+prefix = "wall"
+
+[shell.launcher.providers.windows]
+prefix = "win"
+
+[theme]
+builtin = "Catppuccin"
+mode = "dark"
+source = "builtin"
+
+[theme.templates]
+builtin_ids = ["ghostty", "gtk3", "gtk4"]
+enable_builtin_templates = true
+
+[wallpaper]
+enabled = true
+
+[wallpaper.default]
+path = "~/.config/wallpapers/wallhaven-blue-city.png"
+
+[weather]
+effects = true
+enabled = true
+refresh_minutes = 30
+unit = "metric"
