@@ -155,7 +155,7 @@ type = "sticker"
 
 [lockscreen_widgets.widget.sticker-main.settings]
 background = false
-image_path = "/nix/store/0cfhbskwd93lrf7aaflhkck7jl6dbhfa-noctalia-logo.svg"
+image_path = "/usr/share/noctalia/assets/noctalia.svg"
 opacity = 1.0
 
 [lockscreen_widgets.widget.user-greeting]
