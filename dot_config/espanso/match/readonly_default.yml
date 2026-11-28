@@ -3,9 +3,12 @@
 matches:
 - replace: ä
   trigger: ;ae
+  propagate_case: true
 - replace: ö
   trigger: ;oe
+  propagate_case: true
 - replace: ü
   trigger: ;ue
+  propagate_case: true
 - replace: ß
   trigger: ;ss
