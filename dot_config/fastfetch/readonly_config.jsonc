@@ -10,7 +10,7 @@
     "padding": {
       "right": 1
     },
-    "source": "nixos_small"
+    "source": "arch_small"
   },
   "modules": [
     {
