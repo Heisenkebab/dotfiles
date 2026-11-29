@@ -1,8 +1,9 @@
 # Now
-- [] add noctalia greet
+- [] customize noctalia greet
+- [] customize noctalia lock
 - [] add spicetify
-- [] setup vscode profiles
 # Ideas
 
 # Done
+- [x] add noctalia greet
 - [x] add README 
