@@ -16,7 +16,7 @@ Managed with [chezmoi](https://www.chezmoi.io).
 | System info | [fastfetch](https://github.com/fastfetch-cli/fastfetch) |
 | Font | [JetBrainsMono Nerd Font](https://github.com/ryanoasis/nerd-fonts) |
 
-The Zsh and Neovim configs are not in this repo yet.
+The Zsh config is not in this repo yet.
 
 ## Install
 
@@ -46,3 +46,7 @@ chezmoi apply
 ```sh
 pacman -Qqe | grep -vx paru-debug > ~/.local/share/chezmoi/packages.txt
 ```
+
+## Credits
+
+Wallpaper: [wallhaven.cc/w/e8r7wk](https://wallhaven.cc/w/e8r7wk)
