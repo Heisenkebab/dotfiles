@@ -209,7 +209,7 @@ mode = "dark"
 source = "builtin"
 
 [theme.templates]
-builtin_ids = ["ghostty", "gtk3", "gtk4"]
+builtin_ids = ["gtk3", "gtk4"]
 enable_builtin_templates = true
 
 [wallpaper]

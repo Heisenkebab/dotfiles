@@ -158,9 +158,13 @@ workspace "browser" { open-on-output "DP-1"; }
 workspace "chat" { open-on-output "DP-1"; }
 workspace "music" { open-on-output "HDMI-A-1"; }
 workspace "term" { open-on-output "DP-2"; }
+environment {
+    XDG_CURRENT_DESKTOP "niri"
+}
+//spawn-at-startup "sh" "-c" "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP DISPLAY && systemctl --user restart xdg-desktop-portal"
 spawn-at-startup "noctalia"
 spawn-at-startup "xwayland-satellite"
-spawn-at-startup "sh" "-c" "until niri msg version >/dev/null 2>&1; do sleep 0.1; done; exec ghostty -e tmux a"
+spawn-at-startup "ghostty"
 spawn-at-startup "brave"
 spawn-at-startup "spotify"
 spawn-at-startup "vesktop"
@@ -194,3 +198,5 @@ window-rule {
     draw-border-with-background false
     opacity 0.900000
 }
+
+include "noctalia.kdl"
