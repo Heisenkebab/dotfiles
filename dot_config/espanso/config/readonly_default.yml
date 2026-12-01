@@ -5,3 +5,4 @@ keyboard_layout:
   layout: us
   variant: altgr-intl
 show_notifications: false
+search_shortcut: OFF
